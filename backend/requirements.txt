@@ -1,0 +1,8 @@
+fastapi>=0.115,<0.120
+uvicorn
+python-multipart
+transformers==4.55.4
+opencv-python-headless
+numpy
+pillow
+safetensors
